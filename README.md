@@ -1,5 +1,7 @@
 # [UI UX Pro Max](https://uupm.cc)
 
+> **DeepSeek Harness (DSH) fork:** All 7 skills are pre-adapted for DeepSeek Harness with a ready-to-run installer. Read [README-DSH.md](README-DSH.md) (English) or [README-DSH.pt-BR.md](README-DSH.pt-BR.md) (Português).
+
 <p align="center">
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md">🇦🇿 Azərbaycanca</a> |
   <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md">🇸🇦 العربية</a> |
