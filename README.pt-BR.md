@@ -1,6 +1,10 @@
-# UI UX Pro Max — fork para DeepSeek Harness (DSH)
+# UI/UX Pro Max Skill — Designer para DeepSeek Harness (DSH)
+
+[English](README.md) | **Português (Brasil)**
 
 Este fork empacota o conjunto **UI UX Pro Max** do repositório original como **Agent Skills nativas do DeepSeek Harness (DSH)**. As sete skills são instaladas em `~/.dsh/skills` (ou `%USERPROFILE%\.dsh\skills` no Windows) já adaptadas, sem edição manual.
+
+Este é o README principal do fork **ui-ux-pro-max-skill-designer-for-DSH**. O README original do upstream está preservado em [README-upstream.md](README-upstream.md).
 
 Verificado no **DSH Desktop 0.3.0-rc.2 no Windows 11** com Python 3.14 e Node.js 24. O formato é o mesmo suportado pelo DSH no macOS e Linux; o instalador renderiza o comando do Python conforme o sistema.
 
@@ -16,16 +20,16 @@ Pré-requisitos:
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/Miguel156/ui-ux-pro-max-skill.git
-cd ui-ux-pro-max-skill
+git clone https://github.com/Miguel156/ui-ux-pro-max-skill-designer-for-DSH.git
+cd ui-ux-pro-max-skill-designer-for-DSH
 python dsh\install.py
 ```
 
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/Miguel156/ui-ux-pro-max-skill.git
-cd ui-ux-pro-max-skill
+git clone https://github.com/Miguel156/ui-ux-pro-max-skill-designer-for-DSH.git
+cd ui-ux-pro-max-skill-designer-for-DSH
 python3 dsh/install.py
 ```
 
@@ -109,7 +113,7 @@ Se instalou no escopo de projeto com `--project`, use `--project` também no `ve
 
 ## O que foi adaptado para o DSH
 
-Os arquivos originais (`.claude/skills`, `src/`, `cli/` e as demais integrações) foram preservados, então Claude Code, Cursor, Windsurf e os outros alvos continuam funcionando. O fork adiciona as cópias adaptadas e as ferramentas em `dsh/`:
+Os arquivos originais de skills e integrações (`.claude/skills`, `src/`, `cli/` e os demais alvos) foram preservados, então Claude Code, Cursor, Windsurf e os outros alvos continuam funcionando. O README original do upstream foi preservado como `README-upstream.md`. O fork adiciona as cópias adaptadas e as ferramentas em `dsh/`:
 
 - **Descoberta nativa**: `dsh/install.py` instala em `~/.dsh/skills`, no formato `<skill>/SKILL.md` com dados, scripts, templates e referências.
 - **Caminhos relativos à base**: as instruções resolvem caminhos a partir do diretório da skill reportado pelo DSH (`Base directory for this skill:`), sem depender de `${CLAUDE_PLUGIN_ROOT}`.
@@ -127,8 +131,9 @@ dsh/
   sync_skills.py   regenera dsh/skills a partir de .claude/skills
   install.py       instala as cópias no DSH
   verify.py        testes offline da instalação
-README-DSH.md      guia em inglês
-README-DSH.pt-BR.md  este guia
+README.md          guia principal (inglês)
+README.pt-BR.md    este guia (português)
+README-upstream.md README original do upstream
 ```
 
 Para atualizar depois de puxar mudanças do upstream:
